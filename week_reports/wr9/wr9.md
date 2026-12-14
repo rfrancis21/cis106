@@ -10,4 +10,4 @@
 
 ## Notes 9
 
-[Notes 8](../../notes/notes9/notes9.md)
+[Notes 9](../../notes/notes9/notes9.md)
